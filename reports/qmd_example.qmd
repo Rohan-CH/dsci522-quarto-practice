@@ -10,6 +10,10 @@ format:
     toc: true
     toc-depth: 3
 bibliography: references.bib
+execute:
+  echo: false
+  message: false
+  warning: false
 ---
 
 ```{r}
