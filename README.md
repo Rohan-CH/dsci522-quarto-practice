@@ -83,3 +83,7 @@ The non-software content of this template repository is licensed under the
 [Creative Commons Attribution 4.0 International (CC BY 4.0) License](https://creativecommons.org/licenses/by/4.0/).
 The software content of this template repository is licensed under the [MIT License](https://spdx.org/licenses/MIT.html).
 See the [license file](LICENSE) for more information.
+
+## Report
+
+The rendered report is published on GitHub Pages: https://rohan-ch.github.io/dsci522-quarto-practice/
